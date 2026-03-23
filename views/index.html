@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Libro de Visitas</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <h1>Libro de Visitas</h1>
+
+  <form action="/nuevo-mensaje" method="POST">
+    <div class="container-form">
+    <div>
+      
+      <label>Nombre:</label><br>
+      <input type="text" name="usuario" required>
+    </div>
+
+    <div>
+      <label>Mensaje:</label><br>
+      <textarea name="mensaje" required></textarea>
+    </div>
+</div>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <hr>
+
+  <div id="mensajes">
+    <!-- Aquí se cargarán los mensajes -->
+  </div>
+
+</body>
+</html>
